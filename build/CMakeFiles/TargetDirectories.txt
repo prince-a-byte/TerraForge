@@ -1,0 +1,3 @@
+C:/FunProject/TerraForge/build/CMakeFiles/TerraForge.dir
+C:/FunProject/TerraForge/build/CMakeFiles/ALL_BUILD.dir
+C:/FunProject/TerraForge/build/CMakeFiles/ZERO_CHECK.dir

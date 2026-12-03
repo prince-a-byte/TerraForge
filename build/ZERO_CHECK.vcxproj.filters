@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\FunProject\TerraForge\build\CMakeFiles\76d16167d6323ae16948655e6a4eb372\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{814D88B5-B1B2-33EF-BB93-230152567E4E}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
